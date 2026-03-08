@@ -1,0 +1,9 @@
+cc.wang1.trace.autoconfigure.TraceAutoConfigure
+cc.wang1.trace.autoconfigure.TraceServletAutoConfigure
+cc.wang1.trace.autoconfigure.FeignTraceAutoConfigure
+cc.wang1.trace.autoconfigure.OkHttpTraceAutoConfigure
+cc.wang1.trace.autoconfigure.GrpcTraceClientAutoConfigure
+cc.wang1.trace.autoconfigure.GrpcTraceServerAutoConfigure
+cc.wang1.trace.autoconfigure.KafkaTraceAutoConfigure
+cc.wang1.trace.autoconfigure.AsyncTraceAutoConfigure
+cc.wang1.trace.autoconfigure.StompTraceAutoConfigure
